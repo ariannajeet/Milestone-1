@@ -1,0 +1,10 @@
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1" "-BC:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build" --check-stamp-file "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

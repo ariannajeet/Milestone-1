@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/json-populate"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/1e5e0b7288ba83365e5ec578c9a0e06f/json-populate.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/edc208cc04c09c6c12ee2be26423c386/json-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/c87dcd344286ef33410d7367d380a326/json-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"json-populate"
+		],
+		"name" : "json-populate"
+	}
+}

@@ -1,0 +1,152 @@
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/tmp/json-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "C:\Users\ajjee\OneDrive\Desktop\Arianna Jeet Milestone #1\build\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/download-json-populate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/verify-json-populate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/extract-json-populate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-UPDATE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-update"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-CONFIGURE.RULE
+setlocal
+cd "C:\Users\ajjee\OneDrive\Desktop\Arianna Jeet Milestone #1\build\_deps\json-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-BUILD.RULE
+setlocal
+cd "C:\Users\ajjee\OneDrive\Desktop\Arianna Jeet Milestone #1\build\_deps\json-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-INSTALL.RULE
+setlocal
+cd "C:\Users\ajjee\OneDrive\Desktop\Arianna Jeet Milestone #1\build\_deps\json-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\C87DCD344286EF33410D7367D380A326\JSON-POPULATE-TEST.RULE
+setlocal
+cd "C:\Users\ajjee\OneDrive\Desktop\Arianna Jeet Milestone #1\build\_deps\json-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\EDC208CC04C09C6C12EE2BE26423C386\JSON-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/Debug/json-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/Debug/json-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\1E5E0B7288BA83365E5EC578C9A0E06F\JSON-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild" "-BC:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild" --check-stamp-file "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

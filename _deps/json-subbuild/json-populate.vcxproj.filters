@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\cfb150969f1d732d051581114c7ae14c\json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\f0fadaecc5d2310be627a63357e8b516\json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\6b1730af2e6b539179cd31f645811eb4\json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\ajjee\OneDrive\Desktop\New folder\_deps\json-subbuild\CMakeFiles\json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E1739A40-81FD-3701-B581-5FE275061036}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

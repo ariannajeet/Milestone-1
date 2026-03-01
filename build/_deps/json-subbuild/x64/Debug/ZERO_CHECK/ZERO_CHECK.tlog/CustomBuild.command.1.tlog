@@ -1,0 +1,10 @@
+^C:\USERS\AJJEE\ONEDRIVE\DESKTOP\ARIANNA JEET MILESTONE #1\BUILD\_DEPS\JSON-SUBBUILD\CMAKEFILES\1E5E0B7288BA83365E5EC578C9A0E06F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild" "-BC:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/ajjee/OneDrive/Desktop/Arianna Jeet Milestone #1/build/_deps/json-subbuild/json-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
